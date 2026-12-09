@@ -36,8 +36,8 @@ class ReportFormatConfigTests(unittest.TestCase):
         self.assertEqual(kr_schedule.local_time, "17:00 KST")
         self.assertEqual(kr_schedule.weekdays, "Mon-Fri")
 
-        self.assertEqual(us_schedule.cron, "30 21 * * 1-5")
-        self.assertEqual(us_schedule.local_time, "06:30 KST")
+        self.assertEqual(us_schedule.cron, "30 22 * * 1-5")
+        self.assertEqual(us_schedule.local_time, "07:30 KST")
         self.assertEqual(us_schedule.weekdays, "Tue-Sat KST")
 
     def test_generate_telegram_summary_uses_external_config_order(self):
@@ -139,8 +139,8 @@ class ReportFormatConfigTests(unittest.TestCase):
                     "    # BEGIN GENERATED SCHEDULES",
                     "    # KR | 17:00 KST | 08:00 UTC | Mon-Fri",
                     "    - cron: '00 08 * * 1-5'",
-                    "    # US | 06:30 KST | 21:30 UTC | Tue-Sat KST",
-                    "    - cron: '30 21 * * 1-5'",
+                    "    # US | 07:30 KST | 22:30 UTC | Tue-Sat KST",
+                    "    - cron: '30 22 * * 1-5'",
                     "    # END GENERATED SCHEDULES",
                 ]
             ),
